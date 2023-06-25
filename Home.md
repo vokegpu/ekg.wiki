@@ -1,1 +1,1 @@
-Welcome to the ekg-ui-library wiki!
+Welcome to the EKG UI library wiki!

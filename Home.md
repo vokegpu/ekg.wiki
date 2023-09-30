@@ -9,7 +9,7 @@ Topics:
 # UI
 
 [Abstract Widget](ui/abstractwidget.md)  
-[Button Widget](ui/buttonwidget.md)  
+[Button Widget](https://github.com/vokegpu/ekg-ui-library/wiki/Button-Widget)  
 [Listbox Widget](ui/listboxwidget.md)
 
 # Layout

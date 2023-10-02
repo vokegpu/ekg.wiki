@@ -5,8 +5,8 @@ Welcome to the EKG wiki!
 # UI
 
 - [Abstract Widget](https://github.com/vokegpu/ekg-ui-library/wiki/Abastract)  
-- [Button Widget](https://github.com/vokegpu/ekg-ui-library/wiki/Button-Widget)  
-- [Listbox Widget](ui/listboxwidget.md)
+- [Button Widget](https://github.com/vokegpu/ekg-ui-library/wiki/Button)  
+- [Listbox Widget](https://github.com/vokegpu/ekg-ui-library/wiki/Listbox)
 
 # Layout
 

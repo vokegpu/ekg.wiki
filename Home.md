@@ -11,7 +11,7 @@ Welcome to the EKG wiki!
 
 # Layout
 
-- [Layout Mask](layout/layoutmask.md)  
+- [Layout Mask](https://github.com/vokegpu/ekg-ui-library/wiki/Layout-Mask)  
 - [Layout Dock](layout/layoutdock.md)
 
 # IO

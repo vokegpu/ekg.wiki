@@ -16,4 +16,4 @@ Welcome to the EKG wiki!
 
 # IO
 
-- [Item]()
+- [Item](https://github.com/vokegpu/ekg-ui-library/wiki/Item)

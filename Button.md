@@ -1,14 +1,19 @@
 # Overview
 
 Here you will read these main topics:
+
 - Fundamentals
+
 - Examples
+
 - Methods
-# Fundamentals
+  
+  # Fundamentals
 
 The button widget works fundamentally simply, you have a text, and the alignment of text. Each button has its own optional `ekg::cpu::event` callback event [task](../core/eventtask.md), where you can add one lambda function.
 
 The button widget contains two strings sets `set_text` and `set_tag`, `set_tag` is reserved for user purposes, while `set_text` is the visible text of the widget button.
+
 # Examples
 
 For creating a simple button with no callback event.
@@ -23,7 +28,7 @@ To create a callback button, with [tasks](../core/eventtask.md).
 
 ```cpp
 p_button->set_callback(new ekg::cpu::event("cat", nullptr, [](void *p_callback) {
-	ekg::log() << "Cat!";
+    ekg::log() << "Cat!";
 }));
 ```
 
@@ -221,7 +226,7 @@ Set the type of widget, `abstract` `frame` `button` `label` `slider` `slider2d` 
 ekg::ui::abstract *set_type(const ekg::type &_type);
 ```
 
-Get the type of widget, `abstract` `frame` `button` `label` `slider` `slider2d` `checkbox` `textbox` `combobox` `listbox` `tab` `popup` `scroll`.
+Get the type of widget.
 
 ```cpp
 ekg::type get_type();

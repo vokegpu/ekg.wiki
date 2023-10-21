@@ -1,11 +1,15 @@
 # Overview
 
 Here you will read these topics:
+
 - Fundamentals
+
 - Methods
-# Fundamentals
+  
+  # Fundamentals
 
 The abstract widget is not used for the user-programmer part and is not recommended for any purpose. Abstract widget is used by the runtime core as a polymorphism heritage base for handling everything. 
+
 # Methods
 
 Set tag for reserved purposes.
@@ -98,7 +102,7 @@ Set the type of widget, `abstract` `frame` `button` `label` `slider` `slider2d` 
 ekg::ui::abstract *set_type(const ekg::type &_type);
 ```
 
-Get the type of widget, `abstract` `frame` `button` `label` `slider` `slider2d` `checkbox` `textbox` `combobox` `listbox` `tab` `popup` `scroll`.
+Get the widget type, `abstract` `frame` `button` `label` `slider` `slider2d` `checkbox` `textbox` `combobox` `listbox` `tab` `popup` `scroll`.
 
 ```cpp
 ekg::type get_type();

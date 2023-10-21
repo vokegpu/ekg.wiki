@@ -14,11 +14,20 @@ Welcome to the EKG wiki!
 
 - [Listbox](Listbox)  
 
-# Layout
+# Services & Features
 
-- [Layout Mask](Layout)  
-- 
+- [Layout](Layout)  
+- [Input](Input)
+- [Handler](Handler)
+- [Allocator](Allocator)
+- [GPU Tools](GPU-Tools)
 
-# IO
+# Core
+
+- [IO Events](IO-Events)
+
+- [Task](Task)
+
+# Utility
 
 - [Item](https://github.com/vokegpu/ekg-ui-library/wiki/Item)

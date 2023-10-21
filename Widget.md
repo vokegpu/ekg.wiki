@@ -50,4 +50,4 @@ A level-constant `ekg::level::bottom_level`, and `ekg::level::top_level`defines 
 
 Normal placement(s) `ekg::level::bottom_level` is followed by [layout service](Layout), and can not interrupt the current processing widgets IO (input, events calling) context.
 
-Regular placement(s) `ekg::level::top_level` is followed by a private invocation of [layout service](Layout) features, and has the ability to interrupt the current processing widgets IO (input, events calling) context. `ekg::level::top_level` widgets can not be a child, this rule allows separating IO events processing between top-level and bottom-level widgets.
+Regular placement(s) `ekg::level::top_level` is followed by a private invocation of [layout service](Layout) features, and has the ability to interrupt the current processing widgets IO (input, events calling) context. Top-level widgets can not be a child, this rule allows separating IO events processing between top-level and bottom-level widgets.

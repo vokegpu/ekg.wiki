@@ -1,12 +1,12 @@
 # Overview
 
-Here you will read these topics:
-
 - Fundamentals
 
 - Methods
+
   
-  # Fundamentals
+
+# Fundamentals
 
 The abstract widget is not used for the user-programmer part and is not recommended for any purpose. Abstract widget is used by the runtime core as a polymorphism heritage base for handling everything. 
 

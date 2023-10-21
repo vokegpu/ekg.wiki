@@ -1,19 +1,21 @@
 # Overview
 
-You will read these topics:
 - Fundamentals
 - Examples
 - Methods
+
 # Fundamentals
 
-The EKG library contains an item collector named `ekg::item`, the item is a recursive vector collection. However, the item does not have direct iterator methods accessible.
+The EKG library contains an item collector named `ekg::item`, the item is a recursive vector collection.
+
 # Examples
 
-The item contains four fields:
-- `value` the display text of a UI widget.
-- `state` the current state of a UI widget, such as `hovered`, or `selected`.
-- `attr` the attribute of the item, sets the style and produces different features depending on the widget, such as `ekg::attr::box`, and `ekg::attr::separator`.
-- `child_list` the children of the current item.
+The item contains the following fields:
+
+- `value` display-text/tag of item. 
+- `attr` the attribute flag defines the rendering, and processing behavior.
+- `child_list` child list to other items.
+- `component` geometry data of item component.
 
 Setting a value to an item is simple: 
 
@@ -23,14 +25,19 @@ ekg::item item {"animals"}; // initialization-list implicit
 ekg::item item = {"animals"}; // assign initialization-list implicit
 
 ekg::item item {}; // initialization-list implicit
-item.value = "animals"; // accessing the field, but not too recomendded
+item.value = "animals"; // accessing the field, but is not too recommendedd
 ```
 
 Item contains attr (attributes) flags and state flags, both manually configurable or automatically by setting the value component with special chars.
 
 Special chars:
-- `\t` add automatically the attribute `ekg::attr::separator` to the item.
-- `\\` add automatically the attribute `ekg::attr::box` to the item.
+
+- `\t` add automatically the attribute `ekg::attr::separator`.
+- `\\` add automatically the attribute `ekg::attr::box`.
+- `\1` add automatically the attribute `ekg::attr::category`.
+- `\2` add automatically the attribute `ekg::attr::row`.
+- `\3` add automatically the attribute `ekg::attr::row_member`.
+- `\4` add automatically the attribute `ekg::attr::unselectable`.
 
 ```cpp
 ekg::item item {"Animals"};
@@ -49,7 +56,7 @@ ekg::item item("animals");
 item.insert({"dogs", "cats", "humans"});
 
 for (ekg::item &items : item) {
-	std::cout << items.value << std::endl;
+    std::cout << items.value << std::endl;
 }
 ```
 

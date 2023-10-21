@@ -18,7 +18,7 @@ This philosophy allows more control, and memory security for the application. Wh
 
 Type represents different widgets:
 
-- `ekg::type::abstract` [refers to the abstract UI element.](https://github.com/vokegpu/ekg-ui-library/wiki/Abstract)
+- `ekg::type::abstract` [refers to the abstract UI element.](Abstract.md)
 
 - `ekg::type::frame` [refers to the frame UI element](https://github.com/vokegpu/ekg-ui-library/wiki/Frame)
 

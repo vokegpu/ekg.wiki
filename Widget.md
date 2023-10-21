@@ -46,18 +46,8 @@ Type represents different widgets, and helps check the instance of the current c
 
 # Level
 
-A level-constant `ekg::level::bottom_level`, and `ekg::level::top_level`defines how the widget should be processed and placed. Most of the widgets except popup(s), by use `ekg::level::bottom_level`.
-
-
+A level-constant `ekg::level::bottom_level`, and `ekg::level::top_level`defines how the widget should be processed and placed. Most of the widgets except popup(s), by default sets `ekg::level::bottom_level`.
 
 Normal placement(s) `ekg::level::bottom_level` is followed by [layout service](Layout), and can not interrupt the current processing widgets IO (input, events calling) context.
 
 Regular placement(s) `ekg::level::top_level` is followed by a private invocation of [layout service](Layout) features, and has the ability to interrupt the current processing widgets IO (input, events calling) context. `ekg::level::top_level` widgets can not be a child, this rule allows separating IO events processing between top-level and bottom-level widgets.
-
-
-
-
-
-
-
-

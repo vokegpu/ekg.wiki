@@ -30,4 +30,4 @@ Welcome to the EKG wiki!
 
 # Utility
 
-- [Item](https://github.com/vokegpu/ekg-ui-library/wiki/Item)
+- [Item](Item)

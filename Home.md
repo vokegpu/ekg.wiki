@@ -6,7 +6,7 @@ Welcome to the EKG wiki!
 
 - [Widget](Widget)
 
-- [Abstract](Abastract)  
+- [Abstract](Abstract)  
 
 - [Button](Button)  
 

@@ -16,33 +16,33 @@ This philosophy allows more control, and memory security for the application. Wh
 
 # Type
 
-Type represents different widgets:
+Type represents different widgets, and helps check the instance of the current context widget object class, `ekg::type` contains the following enum(s) constant:
 
-- `ekg::type::abstract` [refers to the abstract UI element.](Abstract)
+- `ekg::type::abstract` [refers to the abstract UI element](Abstract)
 
-- `ekg::type::frame` [refers to the frame UI element](https://github.com/vokegpu/ekg-ui-library/wiki/Frame)
+- `ekg::type::frame` [refers to the frame UI element](Frame)
 
-- `ekg::type::button` [refers to the button UI element](https://github.com/vokegpu/ekg-ui-library/wiki/Button) 
+- `ekg::type::button` [refers to the button UI element](Button) 
 
-- `ekg::type::label` [refers to the label UI element](https://github.com/vokegpu/ekg-ui-library/wiki/Label)
+- `ekg::type::label` [refers to the label UI element](Label)
 
-- `ekg::type::slider` [refers to the slider UI element](https://github.com/vokegpu/ekg-ui-library/wiki/Slider)
+- `ekg::type::slider` [refers to the slider UI element](Slider)
 
-- `ekg::type::slider2d` [refers to the slider 2D UI element](https://github.com/vokegpu/ekg-ui-library/wiki/Slider2d) 
+- `ekg::type::slider2d` [refers to the slider 2D UI element](Slider2d) 
 
-- `ekg::type::checkbox` [refers to the frame UI element](https://github.com/vokegpu/ekg-ui-library/wiki/Checkbox) 
+- `ekg::type::checkbox` [refers to the frame UI element](Checkbox) 
 
-`ekg::type::textbox` 
+- `ekg::type::textbox` [refers to the textbox UI element](Textbox)
 
-`ekg::type::combobox` 
+- `ekg::type::combobox` [refers to the combobox UI element](Combobox) 
 
-`ekg::type::listbox` 
+- `ekg::type::listbox` [refers to the listbox UI element](Listbox) 
 
-`ekg::type::tab`
+- `ekg::type::tab` [refers to the tab UI element](Tab)
 
- `ekg::type::popup` 
+- `ekg::type::popup` [refers to the popup UI element](Popup)
 
-`ekg::type::scroll`
+- `ekg::type::scroll` [refers to the scroll UI element](Scroll)
 
 # Level
 

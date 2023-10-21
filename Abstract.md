@@ -102,7 +102,7 @@ Set the type of widget, `abstract` `frame` `button` `label` `slider` `slider2d` 
 ekg::ui::abstract *set_type(const ekg::type &_type);
 ```
 
-Get the widget type, `abstract` `frame` `button` `label` `slider` `slider2d` `checkbox` `textbox` `combobox` `listbox` `tab` `popup` `scroll`.
+Get the [widget type](Widget#Type).
 
 ```cpp
 ekg::type get_type();

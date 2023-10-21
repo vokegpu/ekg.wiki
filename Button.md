@@ -220,13 +220,13 @@ Get the state of the widget, `visible` `invisible`.
 ekg::state get_state();
 ```
 
-Set the type of widget, `abstract` `frame` `button` `label` `slider` `slider2d` `checkbox` `textbox` `combobox` `listbox` `tab` `popup` `scroll`.
+Set the [widget type](Widget#Type).
 
 ```cpp
 ekg::ui::abstract *set_type(const ekg::type &_type);
 ```
 
-Get the type of widget.
+Get the [widget type](Widget#Type).
 
 ```cpp
 ekg::type get_type();
